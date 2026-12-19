@@ -1,0 +1,6 @@
+{
+  "name": "غلاف",
+  "description": "تطبيق محلي بالكامل لتضمين وقص أغلفة الألبومات وتعديل بيانات الملفات الصوتية والتحقق من حفظها.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
